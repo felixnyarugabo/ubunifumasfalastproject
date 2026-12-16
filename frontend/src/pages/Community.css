@@ -1,0 +1,284 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.community-page {
+  min-height: 100vh;
+  padding: 25px;
+  background: #f4f7f6;
+  font-family: Arial, sans-serif;
+}
+
+.community-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.community-header h1 {
+  color: #123c32;
+  margin-bottom: 7px;
+}
+
+.community-header p {
+  color: #718078;
+  font-size: 14px;
+}
+
+.community-back-button {
+  padding: 11px 17px;
+  border: none;
+  border-radius: 7px;
+  background: #123c32;
+  color: white;
+  cursor: pointer;
+}
+
+.community-chat {
+  max-width: 1100px;
+  height: calc(100vh - 150px);
+  min-height: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+.community-chat-header {
+  padding: 20px;
+  background: #123c32;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.community-chat-header h2 {
+  margin-bottom: 5px;
+}
+
+.community-chat-header span {
+  font-size: 13px;
+  color: #d2e5dd;
+}
+
+.community-chat-header .community-online {
+  color: #a8f0c5;
+}
+
+.community-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.community-message {
+  padding: 15px;
+  max-width: 80%;
+  align-self: flex-start;
+  background: #f0f5f2;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.community-message-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.community-message-top strong {
+  color: #123c32;
+}
+
+.community-message-top small {
+  color: #87938d;
+  font-size: 11px;
+}
+
+.community-role {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 4px 7px;
+  border-radius: 10px;
+  background: #dcece3;
+  color: #176342 !important;
+  font-size: 10px !important;
+  text-transform: capitalize;
+}
+
+.community-message-text {
+  color: #26332d;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.community-image,
+.community-video {
+  display: block;
+  max-width: 100%;
+  max-height: 350px;
+  margin-top: 12px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.community-audio {
+  display: block;
+  max-width: 100%;
+  margin-top: 12px;
+}
+
+.community-delete-button {
+  margin-top: 12px;
+  padding: 7px 11px;
+  border: none;
+  border-radius: 5px;
+  background: #fee2e2;
+  color: #b42318;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.community-empty {
+  margin: auto;
+  text-align: center;
+  color: #718078;
+  line-height: 1.7;
+}
+
+.community-empty h3 {
+  color: #123c32;
+  margin-bottom: 8px;
+}
+
+.community-error {
+  margin: 12px 20px 0;
+  padding: 10px;
+  border-radius: 6px;
+  background: #fee2e2;
+  color: #b42318;
+  font-size: 13px;
+}
+
+.community-form {
+  padding: 15px 20px;
+  border-top: 1px solid #e7eeea;
+}
+
+.community-input-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.community-input-area input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #d9e3dd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+
+.community-input-area input[type="text"]:focus {
+  border-color: #087a50;
+}
+
+.community-attach-button {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #e6f2eb;
+  color: #087a50;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.community-send-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  background: #087a50;
+  color: white;
+  cursor: pointer;
+}
+
+.community-send-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.community-selected-file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  margin-bottom: 10px;
+  background: #e6f2eb;
+  border-radius: 6px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.community-selected-file button {
+  border: none;
+  background: transparent;
+  color: #b42318;
+  cursor: pointer;
+}
+
+.community-file-note {
+  display: block;
+  margin-top: 9px;
+  color: #87938d;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .community-page {
+    padding: 12px;
+  }
+
+  .community-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .community-chat {
+    height: calc(100vh - 180px);
+    min-height: 450px;
+  }
+
+  .community-message {
+    max-width: 95%;
+  }
+
+  .community-message-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .community-input-area {
+    gap: 6px;
+  }
+
+  .community-send-button {
+    padding: 12px;
+  }
+}
